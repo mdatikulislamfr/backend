@@ -1,0 +1,7 @@
+{
+    "path": "/backend/authentication",
+    "ignore": [
+        "node_modules",
+        "test.js"
+    ]
+}
